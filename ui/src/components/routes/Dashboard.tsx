@@ -42,14 +42,14 @@ const Dashboard = () => {
   }
 
   if (isLoading) {
-    return <Loader message="Loading data" />;
+    return <Loader data-testid="dashboard-loader" message="Loading data" />;
   }
 
   if (error) {
     return (
       <Wrapper>
         <ContentWrapper>
-          <ErrorMsg>{t('dashboard.error')}</ErrorMsg>
+          <ErrorMsg data-testid="dashboard-error">{t('dashboard.error')}</ErrorMsg>
         </ContentWrapper>
       </Wrapper>
     );

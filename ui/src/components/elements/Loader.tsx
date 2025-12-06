@@ -6,10 +6,11 @@ import { Caption } from '../../styles/TextStyles';
 
 export type LoaderProps = {
   message: string;
+  'data-testid'?: string;
 };
 
-const Loader = ({ message }: LoaderProps) => (
-  <LoaderWrapper>
+const Loader = ({ message, 'data-testid': dataTestId }: LoaderProps) => (
+  <LoaderWrapper data-testid={dataTestId}>
     <LoaderCard>
       <LoaderImg src={icnLoader} alt={message} />
       <LoaderMsg>{message}</LoaderMsg>

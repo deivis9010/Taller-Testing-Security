@@ -55,11 +55,11 @@ const Login = () => {
 
   return (
     <Wrapper>
-      {isLoading && <Loader message={t('loader.text')} />}
+      {isLoading && <Loader data-testid="loader" message={t('loader.text')} />}
       <ContentWrapper>
         <TitleForm>{t('login.login_title')}</TitleForm>
         <LoginPannel onSubmit={doLogin}>
-          {errorMsg && <ErrorDescription>{errorMsg}</ErrorDescription>}
+          {errorMsg && <ErrorDescription data-testid="error-message">{errorMsg}</ErrorDescription>}
           <LoginForm
             name="email"
             type="email"
